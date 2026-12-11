@@ -1,0 +1,15 @@
+{
+    "model": "ChromaFormer",
+    "epochs_completed": 10,
+    "parameters": 27537375,
+    "train_loss": 0.21391793504171217,
+    "train_accuracy": 0.9254752161105214,
+    "validation_loss": 1.909837414616902,
+    "validation_accuracy": 0.5647414901115303,
+    "precision_macro": 0.4693909605620915,
+    "recall_macro": 0.4624130191464467,
+    "f1_macro": 0.45413219690197953,
+    "training_time_seconds": 54673.17020912698,
+    "average_epoch_time_seconds": 5467.317020912698,
+    "validation_time_seconds": 65.53605699999025
+}

@@ -1,0 +1,15 @@
+{
+    "model": "TS_SERes2Former",
+    "epochs_completed": 10,
+    "parameters": 280113,
+    "train_loss": 0.2342308709776237,
+    "train_accuracy": 0.9180312515963516,
+    "validation_loss": 2.106100229179961,
+    "validation_accuracy": 0.610887681910527,
+    "precision_macro": 0.5340255948899895,
+    "recall_macro": 0.46674539263892306,
+    "f1_macro": 0.45865486494655866,
+    "training_time_seconds": 10029.27498408399,
+    "average_epoch_time_seconds": 1002.927498408399,
+    "validation_time_seconds": 31.5623295000114
+}
